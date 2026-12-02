@@ -1,0 +1,23 @@
+
+# Bank Account Simulation
+
+A simple Bank Account Management System developed using Java.
+
+## Features
+- Deposit Money
+- Withdraw Money
+- Check Account Balance
+- Transaction History
+- Input Validation
+
+## Technologies Used
+- Java
+- OOP Concepts
+- ArrayList
+- Scanner
+- Switch Statement
+
+## How to Run
+1. Open Main.java
+2. Compile: javac Main.java
+3. Run: java Main
